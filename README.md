@@ -134,6 +134,10 @@ olhando o log ou executando a consulta — e corrigia o que não batia.
   preços na AWS Price List API (11 itens conferidos). Também rejeitei usar o total do
   Cost Explorer como custo do projeto, porque ele inclui AWS Config da conta-matriz.
 
+- **Parte 6**: Utilizei para organizar os arquivos de evidências na linguagem de markdown
+  e para me auxiliar no push e pool request no GitHub.
+  
+
 ## Como reproduzir
 
 1. Subir o bucket com zonas `raw/`, `trusted/`, `refined/`.
